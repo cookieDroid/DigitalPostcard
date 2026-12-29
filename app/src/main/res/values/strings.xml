@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Digital Postcard</string>
+    <string name="notification_channel_name">Postcard Receipts</string>
+    <string name="notification_channel_description">Notifications when your postcard is opened on the frame</string>
+</resources>
